@@ -1,0 +1,31 @@
+# Qt 编译产物
+*.o
+*.obj
+*.moc
+*.rcc
+*.ui
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile
+Makefile.Debug
+Makefile.Release
+*.pro.user
+*.pro.user.*
+
+# 编译输出
+build/
+release/QtAdminManager.exe
+debug/QtAdminManager.exe
+
+# 数据库和日志
+*.db
+app.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
